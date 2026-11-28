@@ -1,0 +1,6 @@
+{
+  "name": "Майнкрафт 3D",
+  "description": "Интерактивная 3D воксельная песочница с процедурной генерацией мира, добычей блоков, крафтом и сменой дня и ночи.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
